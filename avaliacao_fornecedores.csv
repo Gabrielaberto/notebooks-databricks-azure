@@ -1,0 +1,13 @@
+id,fornecedor,categoria,cidade,nota,atraso_dias,valor_contrato
+1,Fornecedor Alfa,Transporte,São Paulo,8.5,0,120000
+2,Fornecedor Beta,Manutenção,Curitiba,6.2,5,85000
+3,Fornecedor Gama,Equipamentos,Recife,9.1,0,240000
+4,Fornecedor Delta,Tecnologia,Belo Horizonte,7.8,2,150000
+5,Fornecedor Épsilon,Limpeza,Salvador,5.4,9,40000
+6,Fornecedor Zeta,Segurança,Porto Alegre,8.9,1,95000
+7,Fornecedor Eta,Transporte,Santos,6.9,4,110000
+8,Fornecedor Teta,Manutenção,Goiânia,9.3,0,78000
+9,Fornecedor Iota,Equipamentos,Manaus,4.8,12,310000
+10,Fornecedor Kapa,Tecnologia,Campinas,8.1,1,175000
+11,Fornecedor Lambda,Limpeza,Fortaleza,7.2,3,38000
+12,Fornecedor Mi,Segurança,Vitória,6.5,6,67000
